@@ -194,6 +194,3 @@ msgstr ""
 #, python-format
 msgid "query is a required argument"
 msgstr ""
-
-#~ msgid "Last Modified on"
-#~ msgstr "Última modificación en"

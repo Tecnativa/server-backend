@@ -216,6 +216,3 @@ msgstr "Testa anslutning"
 #, python-format
 msgid "query is a required argument"
 msgstr "fråga är ett obligatoriskt argument"
-
-#~ msgid "Last Modified on"
-#~ msgstr "Senast redigerad"

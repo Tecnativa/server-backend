@@ -218,17 +218,3 @@ msgstr "Prova connessione"
 #, python-format
 msgid "query is a required argument"
 msgstr "la query è un valore richiesto"
-
-#, python-format
-#~ msgid ""
-#~ "\"%(method)s\" method not found, check that all assets are installed for "
-#~ "the %(connector)s connector type."
-#~ msgstr ""
-#~ "metodo \"%(method)s\" non trovato, verificare che tutti gli assets siano "
-#~ "installati per il tipo di connettore %(connector)s."
-
-#~ msgid "Last Modified on"
-#~ msgstr "Ultima modifica il"
-
-#~ msgid "MySQL"
-#~ msgstr "MySQL"

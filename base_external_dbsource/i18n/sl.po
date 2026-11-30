@@ -217,9 +217,3 @@ msgstr "Test povezave"
 #, python-format
 msgid "query is a required argument"
 msgstr "poizvedba je obvezen argument"
-
-#~ msgid "Last Modified on"
-#~ msgstr "Zadnjič spremenjeno"
-
-#~ msgid "External DB Sources"
-#~ msgstr "Viri zunanjih podatkovnih baz"

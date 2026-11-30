@@ -194,9 +194,3 @@ msgstr "Bağlantıyı Dene"
 #, python-format
 msgid "query is a required argument"
 msgstr ""
-
-#~ msgid "Last Modified on"
-#~ msgstr "Son değişiklik"
-
-#~ msgid "External DB Sources"
-#~ msgstr "Dış Veritabanı Kaynakları"

@@ -217,28 +217,3 @@ msgstr "Conexão Teste"
 #, python-format
 msgid "query is a required argument"
 msgstr "Consulta é um argumento requerido"
-
-#, python-format
-#~ msgid ""
-#~ "\"%(method)s\" method not found, check that all assets are installed for "
-#~ "the %(connector)s connector type."
-#~ msgstr ""
-#~ "Método \"%(method)s\" não encontrado, verifique se todos os ativos estão "
-#~ "instalados para o tipo de conector %(connector)s."
-
-#~ msgid "Last Modified on"
-#~ msgstr "Última atualização em"
-
-#~ msgid "MySQL"
-#~ msgstr "MySQL"
-
-#, python-format
-#~ msgid ""
-#~ "\"%s\" method not found, check that all assets are installed for the %s "
-#~ "connector type."
-#~ msgstr ""
-#~ "\"%s\" método não encontrado, verifique se todos os ativos estão "
-#~ "instalados para o tipo de conector %s."
-
-#~ msgid "External DB Sources"
-#~ msgstr "Fontes BD externo"

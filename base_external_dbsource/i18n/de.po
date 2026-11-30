@@ -210,14 +210,3 @@ msgstr ""
 #, python-format
 msgid "query is a required argument"
 msgstr ""
-
-#~ msgid "Last Modified on"
-#~ msgstr "Zuletzt geändert am"
-
-#, python-format
-#~ msgid ""
-#~ "\"%s\" method not found, check that all assets are installed for the %s "
-#~ "connector type."
-#~ msgstr ""
-#~ "\"%s\" Verfahren nicht gefunden, prüfen Sie das Vorhandensein aller "
-#~ "Voraussetzungen für Verbindungsart %s."

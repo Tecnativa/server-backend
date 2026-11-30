@@ -216,6 +216,3 @@ msgstr "Test forbindelse"
 #, python-format
 msgid "query is a required argument"
 msgstr "forespørgsel er et påkrævet argument"
-
-#~ msgid "Last Modified on"
-#~ msgstr "Sidst ændret den"

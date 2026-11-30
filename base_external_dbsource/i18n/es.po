@@ -220,29 +220,3 @@ msgstr "Probar conexión"
 #, python-format
 msgid "query is a required argument"
 msgstr "la consulta es un argumento requerido"
-
-#, python-format
-#~ msgid ""
-#~ "\"%(method)s\" method not found, check that all assets are installed for "
-#~ "the %(connector)s connector type."
-#~ msgstr ""
-#~ "No se encontró el método \"%(method)s\", verifique que todos los recursos "
-#~ "estén instalados para el tipo de conector %(connector)s."
-
-#~ msgid "Last Modified on"
-#~ msgstr "Última actualización el"
-
-#~ msgid "MySQL"
-#~ msgstr "MySQL"
-
-#~ msgid "Microsoft SQL Server"
-#~ msgstr "Microsoft SQL Server"
-
-#~ msgid "SQLite"
-#~ msgstr "SQLite"
-
-#~ msgid "Firebird"
-#~ msgstr "Firebird"
-
-#~ msgid "ODBC"
-#~ msgstr "ODBC"

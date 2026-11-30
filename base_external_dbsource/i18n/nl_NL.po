@@ -194,24 +194,3 @@ msgstr "Test Verbinding"
 #, python-format
 msgid "query is a required argument"
 msgstr ""
-
-#~ msgid "Last Modified on"
-#~ msgstr "Laatst gewijzigd op"
-
-#~ msgid "MySQL"
-#~ msgstr "MySQL"
-
-#~ msgid "External DB Sources"
-#~ msgstr "Externe DB bronnen"
-
-#~ msgid "Microsoft SQL Server"
-#~ msgstr "Microsoft SQL Server"
-
-#~ msgid "SQLite"
-#~ msgstr "SQLite"
-
-#~ msgid "Firebird"
-#~ msgstr "Firebird"
-
-#~ msgid "ODBC"
-#~ msgstr "ODBC"
